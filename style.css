@@ -1,0 +1,93 @@
+body {
+  background-color: hsl(217, 54%, 11%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 435px;
+  background-color: hsl(216, 50%, 16%);
+  border-radius: 20px;
+  height: 740px;
+  margin-top: 220px;
+}
+
+.img1 {
+  border-radius: 10px;
+  width: 375px;
+  height: 365px;
+  margin-left: 30px;
+  margin-top: 27px;
+}
+
+.text1 {
+  margin-left: 25px;
+  color: hsl(0, 0%, 100%);
+}
+
+.text2 {
+  margin-left: 25px;
+  font-size: 25px;
+  color: hsl(0, 0%, 60%);
+}
+
+.text3 {
+  margin-left: 25px;
+  font-size: 25px;
+  color: hsl(0, 0%, 60%);
+  margin-top: -20px;
+}
+
+.icon1 {
+  width: 15px;
+  height: 25px;
+  margin-left: 25px;
+}
+
+.icon2 {
+  width: 23px;
+  height: 23px;
+  margin-left: 230px;
+  padding-bottom: -100px;
+}
+
+.para {
+  display: flex;
+  justify-content: space-between;
+}
+
+.p1 {
+  margin-left: 50px;
+  margin-top: -34px;
+  font-size: 25px;
+  color: hsl(178, 100%, 50%);
+}
+
+.p2 {
+  margin-right: -650px;
+  margin-top: -31px;
+  font-size: 25px;
+  color: hsl(0, 0%, 60%);
+}
+
+.line {
+  color: hsl(0, 0%, 60%);
+  margin-right: 41px;
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+.avatar {
+  width: 40px;
+  border-color: hsl(0, 33%, 97%);
+  border-style: solid;
+  border-radius: 60px;
+}
+
+.text4 {
+  font-size: 20px;
+  color: hsl(0, 0%, 60%);
+  margin-left: 70px;
+  margin-top: -40px;
+}
